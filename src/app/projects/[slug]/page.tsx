@@ -33,11 +33,11 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
   return (
     <article className="container-x flex flex-col gap-16 pt-10 pb-24 md:pt-14">
       <nav aria-label="Breadcrumb" className="font-mono text-xs text-muted">
-        <Link href="/#proiecte" className="hover:text-fg">
+        <Link href="/proiecte/" className="hover:text-fg">
           ← Proiecte
         </Link>
         <span className="mx-2">/</span>
-        <Link href={`/#cat-${project.category}`} className="hover:text-fg">
+        <Link href={`/proiecte/#cat-${project.category}`} className="hover:text-fg">
           {categoryLabel(project.category)}
         </Link>
       </nav>

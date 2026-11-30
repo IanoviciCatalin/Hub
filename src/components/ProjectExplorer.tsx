@@ -10,7 +10,7 @@ type Filter = CategoryId | "all";
 
 /**
  * Lista tuturor proiectelor, cu filtru pe categorii.
- * Filtrul se poate seta si din link: /#cat-embedded
+ * Filtrul se poate seta si din link: /proiecte/#cat-embedded
  */
 export function ProjectExplorer({ projects }: { projects: Project[] }) {
   const [filter, setFilter] = useState<Filter>("all");

@@ -5,7 +5,8 @@
   "outputDirectory": "out",
   "redirects": [
     { "source": "/unipulse", "destination": "/unipulse/", "permanent": true },
-    { "source": "/unipulse/admin", "destination": "/unipulse/admin/", "permanent": true }
+    { "source": "/unipulse/admin", "destination": "/unipulse/admin/", "permanent": true },
+    { "source": "/proiecte", "destination": "/proiecte/", "permanent": true }
   ],
   "rewrites": [
     {

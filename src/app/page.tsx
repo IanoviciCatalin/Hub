@@ -1,7 +1,7 @@
 import { Hero } from "@/components/Hero";
 import { Categories } from "@/components/Categories";
 import { FeaturedProject } from "@/components/FeaturedProject";
-import { ProjectExplorer } from "@/components/ProjectExplorer";
+import Link from "next/link";
 import { SectionHeading } from "@/components/SectionHeading";
 import { About } from "@/components/About";
 import { Contact } from "@/components/Contact";
@@ -22,9 +22,10 @@ export default function Home() {
             <FeaturedProject key={p.slug} project={p} flip={i % 2 === 1} />
           ))}
         </div>
-        <div className="flex flex-col gap-6 pt-14">
-          <SectionHeading eyebrow="Toate proiectele" title="Arhiva" />
-          <ProjectExplorer projects={projects} />
+        <div>
+          <Link href="/proiecte/" className="btn">
+            Vezi toate proiectele <span className="arrow" aria-hidden="true">→</span>
+          </Link>
         </div>
       </section>
       <About />
