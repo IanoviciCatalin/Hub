@@ -21,7 +21,7 @@ export const profile = {
     "Automatizare": ["Import si procesare Excel", "ETL", "View-uri SQL pentru raportare"],
     "Interese": ["Embedded", "IoT", "Home Automation", "AI"],
   } as Record<string, string[]>,
-  email: "cata45513@gmail.com",
+  email: "catalinv.ianovici@gmail.com",
   links: [
     { label: "GitHub", href: "https://github.com/IanoviciCatalin" },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/ianovici-catalin-valentin-189459282/" },

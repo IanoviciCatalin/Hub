@@ -26,7 +26,7 @@ export function Categories() {
           return (
             <li key={c.id}>
               <Link
-                href={`/#cat-${c.id}`}
+                href={`/proiecte/#cat-${c.id}`}
                 className="flex h-full flex-col gap-1 rounded-xl border border-line bg-surface p-4 transition-colors hover:border-line-strong"
               >
                 <span className="font-medium">{c.label}</span>
