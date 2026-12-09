@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { profile } from "@/content/profile";
-import { HeroPolyhedron } from "./HeroPolyhedron";
+import { HeroPcb } from "./HeroPcb";
 
 export function Hero() {
   return (
@@ -32,7 +32,7 @@ export function Hero() {
           </Link>
         </div>
       </div>
-      <HeroPolyhedron className="mx-auto aspect-square w-[78%] max-w-[520px] md:w-full" />
+      <HeroPcb className="mx-auto aspect-square w-[78%] max-w-[520px] md:w-full" />
     </section>
   );
 }
