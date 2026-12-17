@@ -1,7 +1,6 @@
-# Hub de proiecte · design Graphite
+# Hub de proiecte 
 
 Site personal care funcționează ca hub pentru proiecte (software, automation & IoT, embedded, AI & data).
-Construit după conceptul **Graphite** aprobat în etapa de design.
 
 ## Pornire
 
@@ -11,16 +10,6 @@ npm run dev        # http://localhost:3000
 npm run build      # generează site-ul static în out/
 ```
 
-Folderul `out/` poate fi publicat pe orice hosting static. Cel mai simplu: importă repo-ul în
-[Vercel](https://vercel.com/new) sau Netlify, fără nicio configurare.
-
-## Ce trebuie completat
-
-| Fișier | Ce conține |
-|---|---|
-| `src/content/profile.ts` | Numele, titlul din hero, textul „Despre”, competențe, email, linkuri |
-| `src/content/projects.ts` | Lista proiectelor. Cele cu `example: true` sunt locțiitoare |
-| `public/projects/<slug>/` | Imaginile și videoclipurile fiecărui proiect |
 
 ## Cum adaugi un proiect
 
